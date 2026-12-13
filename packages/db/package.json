@@ -23,7 +23,7 @@
 		"@stumpr/config": "workspace:*",
 		"@types/pg": "^8.23.1",
 		"drizzle-kit": "1.0.0-rc.6",
-		"typescript": "^6.0.3",
+		"typescript": "catalog:",
 		"varlock": "catalog:"
 	}
 }

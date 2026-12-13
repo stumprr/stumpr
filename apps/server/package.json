@@ -3,13 +3,13 @@
 	"type": "module",
 	"main": "src/index.ts",
 	"scripts": {
+		"dev": "bun run --hot src/index.ts",
 		"build": "tsc -b ../../packages/api && tsdown",
+		"start": "bun run dist/index.mjs",
 		"check-types": "tsc -b ../../packages/api && tsc --noEmit",
 		"compile": "bun build --compile --no-compile-autoload-dotenv --minify --sourcemap --bytecode ./src/index.ts --outfile server",
-		"dev": "bun run --hot src/index.ts",
-		"start": "bun run dist/index.mjs",
-		"env:generate": "varlock codegen",
-		"auth:generate": "varlock run -- bun x auth@latest generate --config src/services.ts --output ../../packages/db/src/schema/auth.ts --yes"
+		"auth:generate": "varlock run -- bun x auth@latest generate --config src/services.ts --output ../../packages/db/src/schema/auth.ts --yes",
+		"env:generate": "varlock codegen"
 	},
 	"dependencies": {
 		"@orpc/openapi": "catalog:",
@@ -31,6 +31,6 @@
 		"@types/cors": "^2.8.19",
 		"@types/express": "^5.0.6",
 		"tsdown": "^0.23.7",
-		"typescript": "^6.0.3"
+		"typescript": "catalog:"
 	}
 }

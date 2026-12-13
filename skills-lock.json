@@ -14,12 +14,47 @@
 			"sourceUrl": "https://www.evlog.dev",
 			"wellKnownDigest": "sha256:21fbebb5c132417e75732ff78c0367682331cefb5af2dec2afc31f73d77b1341"
 		},
+		"polar-config": {
+			"commit": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+			"computedHash": "ebc23be5e7536205cee06e8adb068e603ecb941e5d4f347fa924057bab184551",
+			"skillPath": "skills/polar-config/SKILL.md",
+			"source": "polarsource/agent-toolkit",
+			"sourceType": "github"
+		},
+		"polar-integration": {
+			"commit": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+			"computedHash": "20fc3d1eec6fcb14aec682fd59bf5fdf7bf58829cd25466c85b8d0b04c8bf7e4",
+			"skillPath": "skills/polar-integration/SKILL.md",
+			"source": "polarsource/agent-toolkit",
+			"sourceType": "github"
+		},
+		"polar-migration": {
+			"commit": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+			"computedHash": "2658823080463e6541fd67ef613c5f403acf8750e21d5527aae274c17d26091d",
+			"skillPath": "skills/polar-migration/SKILL.md",
+			"source": "polarsource/agent-toolkit",
+			"sourceType": "github"
+		},
+		"polar-testing": {
+			"commit": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+			"computedHash": "6b917f79683bcf5f0a5aec638ee11f36caac322777f0a22622cdc01eb4fd8dc6",
+			"skillPath": "skills/polar-testing/SKILL.md",
+			"source": "polarsource/agent-toolkit",
+			"sourceType": "github"
+		},
 		"review-logging-patterns": {
 			"computedHash": "d5e68f29db21f7904b7bdac59784fbcea32602758cc3378f9fb8c7829473108a",
 			"source": "evlog.dev",
 			"sourceType": "well-known",
 			"sourceUrl": "https://www.evlog.dev",
 			"wellKnownDigest": "sha256:727fd69034bb54c77d7f1b5b76c532a18da780c7ddc49932139b92b7b72bd5c8"
+		},
+		"setup-polar": {
+			"commit": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+			"computedHash": "64139d5ae0b9ee5cfa3534d57db8dd074e509d5111b52283ec9a983f042f124f",
+			"skillPath": "skills/setup-polar/SKILL.md",
+			"source": "polarsource/agent-toolkit",
+			"sourceType": "github"
 		},
 		"turborepo": {
 			"commit": "c3d84c9de66f79f9416649021623f3ac39a65d02",
