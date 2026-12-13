@@ -1,0 +1,72 @@
+{
+	"name": "stumpr",
+	"private": true,
+	"workspaces": {
+		"packages": [
+			"apps/*",
+			"packages/*"
+		],
+		"catalog": {
+			"zod": "^4.6.7",
+			"@types/bun": "^1.4.4",
+			"varlock": "1.25.0",
+			"@orpc/server": "^1.17.3",
+			"@orpc/openapi": "^1.17.3",
+			"@orpc/zod": "^1.17.3",
+			"better-auth": "1.7.30",
+			"lucide-react": "^1.89.0",
+			"next-themes": "^0.4.6",
+			"sonner": "^2.0.8",
+			"@orpc/tanstack-query": "^1.17.3",
+			"@orpc/client": "^1.17.3",
+			"@tanstack/react-query": "^5.108.7",
+			"@tanstack/react-form": "^1.33.5",
+			"@polar-sh/better-auth": "^3.0.0",
+			"@types/react-dom": "^19.3.0",
+			"tailwindcss": "^4.3.5",
+			"@better-auth/expo": "1.7.30",
+			"drizzle-orm": "1.0.0-rc.6"
+		}
+	},
+	"type": "module",
+	"scripts": {
+		"dev": "turbo run dev",
+		"build": "turbo run build",
+		"check": "oxlint --fix --fix-suggestions && oxfmt --write",
+		"check-types": "turbo run check-types",
+		"dev:native": "turbo run dev -F native --",
+		"dev:web": "turbo run dev -F web --",
+		"dev:server": "turbo run dev -F server --",
+		"db:push": "turbo run db:push -F @stumpr/db --",
+		"db:studio": "turbo run db:studio -F @stumpr/db --",
+		"db:generate": "turbo run db:generate -F @stumpr/db --",
+		"db:migrate": "turbo run db:migrate -F @stumpr/db --",
+		"db:start": "docker compose up -d postgres",
+		"db:watch": "docker compose up postgres",
+		"db:stop": "docker compose stop postgres",
+		"db:down": "docker compose down postgres",
+		"docker:build": "docker compose build",
+		"docker:up": "docker compose up -d --build",
+		"docker:down": "docker compose down",
+		"docker:logs": "docker compose logs -f",
+		"auth:generate": "cd apps/server && bun run auth:generate",
+		"env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./apps/native/ && varlock codegen --path ./packages/db/",
+		"postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./apps/native/ && varlock codegen --path ./packages/db/"
+	},
+	"dependencies": {
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@stumpr/config": "workspace:*",
+		"@tailwindcss/language-server": "^0.16.0",
+		"@types/bun": "catalog:",
+		"lefthook": "latest",
+		"oxfmt": "^0.80.0",
+		"oxlint": "^1.95.0",
+		"tailwint": "^1.1.16",
+		"turbo": "^2.11.14",
+		"typescript": "^6.0.3",
+		"varlock": "catalog:"
+	},
+	"packageManager": "bun@1.4.5"
+}

@@ -1,0 +1,33 @@
+{
+	"skills": {
+		"analyze-logs": {
+			"computedHash": "7eb0c4aa4c517767bec18b858523c9021485d054b7ecae0d4f9fb6e428b0c8ff",
+			"source": "evlog.dev",
+			"sourceType": "well-known",
+			"sourceUrl": "https://www.evlog.dev",
+			"wellKnownDigest": "sha256:9e26882ed5233c01cae6d530b7b3b3c3a8c187ec53e269448d823e0065b06d09"
+		},
+		"build-audit-logs": {
+			"computedHash": "152ec4c3e721b538d9ab0eeb1e41a7e535654013b4063df6ecb02a240fecbe00",
+			"source": "evlog.dev",
+			"sourceType": "well-known",
+			"sourceUrl": "https://www.evlog.dev",
+			"wellKnownDigest": "sha256:21fbebb5c132417e75732ff78c0367682331cefb5af2dec2afc31f73d77b1341"
+		},
+		"review-logging-patterns": {
+			"computedHash": "d5e68f29db21f7904b7bdac59784fbcea32602758cc3378f9fb8c7829473108a",
+			"source": "evlog.dev",
+			"sourceType": "well-known",
+			"sourceUrl": "https://www.evlog.dev",
+			"wellKnownDigest": "sha256:727fd69034bb54c77d7f1b5b76c532a18da780c7ddc49932139b92b7b72bd5c8"
+		},
+		"turborepo": {
+			"commit": "c3d84c9de66f79f9416649021623f3ac39a65d02",
+			"computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4",
+			"skillPath": "skills/turborepo/SKILL.md",
+			"source": "vercel/turborepo",
+			"sourceType": "github"
+		}
+	},
+	"version": 2
+}

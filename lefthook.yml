@@ -1,0 +1,26 @@
+# Lefthook configuration
+# https://github.com/evilmartians/lefthook
+
+pre-commit:
+  parallel: true
+  jobs:
+    - name: check-types
+      glob: "*.{ts,tsx,js,jsx}"
+      run: bun run check-types
+    - name: oxlint
+      glob: "*.{js,ts,jsx,tsx,mjs,cjs}"
+      run: bun oxlint --fix --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
+    - name: oxfmt
+      glob: "*.{js,ts,jsx,tsx,mjs,cjs,json,jsonc,css,scss}"
+      run: bun oxfmt --write --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
+    - name: tailwint
+      glob: "apps/web/src/**/*.{jsx,tsx,html,css}"
+      run: bun tailwint --fix {staged_files}
+      stage_fixed: true
+
+pre-push:
+  jobs:
+    - name: build
+      run: bun run build

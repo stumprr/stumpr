@@ -1,0 +1,25 @@
+{
+	"name": "@stumpr/api",
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./*": "./src/*.ts"
+	},
+	"scripts": {
+		"build": "tsc -b",
+		"check-types": "tsc -b"
+	},
+	"dependencies": {
+		"@orpc/client": "catalog:",
+		"@orpc/openapi": "catalog:",
+		"@orpc/server": "catalog:",
+		"@orpc/zod": "catalog:",
+		"@stumpr/auth": "workspace:*",
+		"@stumpr/db": "workspace:*",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@stumpr/config": "workspace:*",
+		"typescript": "^6.0.3"
+	}
+}

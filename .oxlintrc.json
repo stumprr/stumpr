@@ -1,0 +1,39 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"ignorePatterns": ["node_modules", "**/dist/", ".agents/", ".turbo/", ".vercel/", "**/routeTree.gen.ts"],
+	"plugins": ["react", "node", "typescript", "import", "react-perf", "unicorn", "promise", "oxc", "jsdoc"],
+	"categories": {
+		"correctness": "warn"
+	},
+	"rules": {
+		"typescript/no-import-type-side-effects": ["warn"],
+		"typescript/consistent-type-definitions": ["warn", "type"],
+		"typescript/consistent-type-imports": ["warn", { "prefer": "type-imports", "fixStyle": "inline-type-imports" }],
+		"import/consistent-type-specifier-style": ["warn", "prefer-top-level-if-only-type-imports"],
+		"unicorn/filename-case": ["error", { "case": "kebabCase" }],
+		"func-style": ["warn", "expression", { "overrides": { "namedExports": "declaration" } }]
+	},
+	"env": {
+		"builtin": true
+	},
+	"settings": {
+		"react": {
+			"version": "19.3.1",
+			"linkComponents": [{ "name": "Link", "attributes": ["to", "href"] }]
+		}
+	},
+	"overrides": [
+		{
+			"files": ["apps/web/src/routes/**"],
+			"rules": {
+				"func-style": ["warn", "declaration", { "allowArrowFunctions": true }]
+			}
+		},
+		{
+			"files": ["packages/ui/src/components/**"],
+			"rules": {
+				"func-style": ["warn", "declaration", { "allowArrowFunctions": true }]
+			}
+		}
+	]
+}
